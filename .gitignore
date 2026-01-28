@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+behavior_packs/enchant_mod_BP/scripts/
+dist/
+
+# Environment file(s)
+.env
+
+# IDE and editor files
+.vscode/
+
+# LLM preference files
+.claude/
+CLAUDE.md

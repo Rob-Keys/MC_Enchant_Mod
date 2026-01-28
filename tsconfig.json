@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "module": "ES2020",
+    "target": "ES2021",
+    "moduleResolution": "Node",
+    "lib": ["ES2021"],
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "strict": true,
+    "strictNullChecks": true,
+    "noImplicitAny": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "declaration": false,
+    "declarationMap": false,
+    "sourceMap": true,
+    "baseUrl": "./src",
+    "rootDir": "./src",
+    "outDir": "./behavior_packs/enchant_mod_BP/scripts",
+    "paths": {
+      "@enchantments/*": ["enchantments/*"],
+      "@events/*": ["events/*"],
+      "@systems/*": ["systems/*"],
+      "@utils/*": ["utils/*"]
+    }
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules", "tools", "**/*.test.ts"]
+}

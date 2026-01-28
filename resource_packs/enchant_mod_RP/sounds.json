@@ -1,0 +1,35 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "enchant_mod.lifesteal": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "sounds/enchantments/lifesteal",
+          "volume": 0.8,
+          "pitch": 1.0
+        }
+      ]
+    },
+    "enchant_mod.frost": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "sounds/enchantments/frost",
+          "volume": 0.8,
+          "pitch": 1.0
+        }
+      ]
+    },
+    "enchant_mod.thunder": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "sounds/enchantments/thunder",
+          "volume": 1.0,
+          "pitch": 1.0
+        }
+      ]
+    }
+  }
+}

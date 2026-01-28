@@ -1,0 +1,50 @@
+{
+  "name": "enchant_mod",
+  "version": "1.0.0",
+  "description": "Custom enchantments mod for Minecraft Bedrock Edition",
+  "type": "module",
+  "main": "src/main.ts",
+  "scripts": {
+    "build": "node esbuild.config.mjs",
+    "build:dev": "node esbuild.config.mjs --dev",
+    "build:watch": "node esbuild.config.mjs --watch",
+    "deploy": "npm run build && node --import tsx tools/deploy.ts",
+    "deploy:watch": "npm run build:watch",
+    "package": "npm run build && node --import tsx tools/package.ts",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf behavior_packs/enchant_mod_BP/scripts dist",
+    "uuid": "node --import tsx tools/generate-uuid.ts"
+  },
+  "dependencies": {
+    "@minecraft/server": "2.1.0-beta.1.21.90-stable",
+    "@minecraft/server-ui": "2.1.0-beta.1.21.90-stable"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "archiver": "^7.0.0",
+    "@types/archiver": "^6.0.0",
+    "dotenv": "^16.4.0",
+    "esbuild": "^0.20.0",
+    "eslint": "^8.57.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "prettier": "^3.2.0",
+    "typescript": "^5.3.0",
+    "tsx": "^4.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "MIT",
+  "keywords": [
+    "minecraft",
+    "bedrock",
+    "addon",
+    "enchantments",
+    "scripting"
+  ]
+}

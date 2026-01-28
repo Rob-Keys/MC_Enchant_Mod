@@ -1,0 +1,22 @@
+## Enchant Mod - English (US) Localization
+
+## Pack Info
+pack.name=Enchant Mod
+pack.description=Custom enchantments system for Minecraft Bedrock Edition
+
+## Enchantment Names
+enchantment.enchant_mod:lifesteal.name=Lifesteal
+enchantment.enchant_mod:frost_aspect.name=Frost Aspect
+enchantment.enchant_mod:thunder_strike.name=Thunder Strike
+enchantment.enchant_mod:vampiric.name=Vampiric
+
+## Enchantment Descriptions
+enchantment.enchant_mod:lifesteal.description=Heals the attacker for a portion of damage dealt
+enchantment.enchant_mod:frost_aspect.description=Slows enemies on hit
+enchantment.enchant_mod:thunder_strike.description=Chance to strike enemies with lightning
+enchantment.enchant_mod:vampiric.description=Drains life from enemies over time
+
+## Messages
+message.enchant_mod.loaded=Enchant Mod loaded successfully!
+message.enchant_mod.enchantment_applied=Enchantment applied!
+message.enchant_mod.enchantment_removed=Enchantment removed!

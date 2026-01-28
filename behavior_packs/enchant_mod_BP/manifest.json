@@ -1,0 +1,47 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "pack.name",
+    "description": "pack.description",
+    "uuid": "aa4d1dd4-e59d-4e57-af21-d451ba6135bc",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "description": "Enchant Mod data module",
+      "type": "data",
+      "uuid": "6bfe8d0b-d735-4b27-b3bc-0dff6e419749",
+      "version": [1, 0, 0]
+    },
+    {
+      "description": "Enchant Mod script module",
+      "type": "script",
+      "language": "javascript",
+      "uuid": "7afd40c7-5a64-456f-920e-92f842e8e6f5",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "23146dcb-e108-4434-bca8-39905c35e746",
+      "version": [1, 0, 0]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.1.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.1.0"
+    }
+  ],
+  "metadata": {
+    "authors": ["Your Name"],
+    "license": "MIT",
+    "generated_with": {
+      "enchant_mod_tools": ["1.0.0"]
+    }
+  }
+}
